@@ -888,7 +888,7 @@ end
 -- ---------------------------------------------------------------------
 
 if vim ~= nil and vim.api ~= nil and vim.api.nvim_create_user_command ~= nil then
-  vim.api.nvim_create_user_command("MultiLatexWordCount", function(opts)
+  vim.api.nvim_create_user_command("GetWordCountMulti", function(opts)
     local config = M.default_config()
     if opts.args and opts.args ~= "" then
       local ok, err = pcall(M.load_config, config, opts.args)
@@ -904,7 +904,7 @@ if vim ~= nil and vim.api ~= nil and vim.api.nvim_create_user_command ~= nil the
     end
   end, { nargs = "?", complete = "file", desc = "Count real (visible) words in the current LaTeX buffer (Including other files)" })
 
-  vim.api.nvim_create_user_command("SingleLatexWordCount", function(opts)
+  vim.api.nvim_create_user_command("GetWordCountSingle", function(opts)
     local config = M.default_config()
     if opts.args and opts.args ~= "" then
       local ok, err = pcall(M.load_config, config, opts.args)

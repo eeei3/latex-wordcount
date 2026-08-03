@@ -1,4 +1,4 @@
-" Title:        latex-wordcount.vim 
+" Title:        latex_wordcount.vim 
 " Description:  A plugin to provide a more accurate wordcount of a LaTeX
 " document
 " Last Change:  14 July, 2026 
@@ -13,15 +13,10 @@ endif
 let g:loaded_latex_wordcount = 1
 
 " Exposes the plugin's functions for use as commands in Vim.
-command! -nargs=0 GetWordCountSingle call latex-wordcount#GetWordCountSingle()
-command! -nargs=0 GetWordCountMulti call latex-wordcount#GetWordCountMulti()
-"command! -nargs=0 AspellCheck call latex-wordcount#AspellCheck()
+command! -nargs=0 GetWordCountSingle call latex_wordcount#GetWordCountSingle()
+command! -nargs=0 GetWordCountMulti call latex_wordcount#GetWordCountMulti()
 
 if !exists('g:json_path')
-    let g:json_path= "~/.config"
+    let g:json_path= "~/.config/nvim/cmds.json"
 endif
-"
-"if !exists('g:my_plugin_max_items')
-"    let g:my_plugin_max_items = 50
-"endif
     
